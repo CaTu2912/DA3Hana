@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: my-api
+    env: node
+    repo: https://github.com/NgocHHine/appi.git
+    branch: main
+    startCommand: "npm start"
+    envVars:
+      - key: NODE_ENV
+        value: production
