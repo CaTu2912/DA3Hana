@@ -1,0 +1,567 @@
+.home-container {
+    text-align: center;
+    background-color: #ffffff;
+  }
+  
+  .home-container h2 {
+    font-family: Montserrat, sans-serif !important;
+    padding: 20px;
+    text-align: left;
+    font-size: 2.5rem;
+    color: #333;
+  }
+  
+  .home-container p {
+    font-size: 1.2rem;
+    color: #666;
+    margin: 0px 0;
+  }
+  
+  .btn-book {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: #fff;
+    background-color: #007bff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  .btn-book:hover {
+    background-color: #0056b3;
+  }
+  /* Tiêu đề dịch vụ */
+.section-title {
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Lưới dịch vụ */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 90%;
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+
+/* Thẻ dịch vụ */
+.service-card {
+  text-decoration: none;
+  display: flex;
+  font-family: Montserrat, sans-serif !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  cursor: pointer;
+  color: #000;
+  border: 1.5px solid #28495b4f; /* màu xanh nhạt hoặc bạn có thể dùng #00aaff50 */
+
+
+}
+
+/* Hiệu ứng hover */
+.service-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  cursor: pointer;
+}
+
+/* Icon dịch vụ */
+.service-card svg {
+  width: 150px;
+  height: 70px;
+  padding: 5px;
+  border-radius: 50%;
+  background-color: rgba(255, 193, 7, 0.2);
+  color: #007bff;
+}
+
+/* Tiêu đề dịch vụ */
+.service-card h3 {
+  font-size: 30px;
+  font-weight: 250px;
+  padding: 0px 20px;
+  color: black;
+}
+
+/* Chuyên khoa */
+.specialty-section-ck {
+  max-width: 100%;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  padding-top: 10px;
+}
+/* cơ sở y tế*/
+.specialty-section-cs {
+  max-width: 100%;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  padding-top: 20px;
+}
+
+.specialty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.h2 {
+  font-family: Montserrat, sans-serif !important;
+  font-size: 90px;
+  font-weight: bold;
+}
+
+.view-more {
+  background-color: #d0f0ff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 16px;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.specialty-grid-ck {
+  display: flex;
+  gap: 50px;
+  overflow-x: hidden;
+  height: 28%;
+}
+
+.specialty-grid-cs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+.specialty-card-cs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  text-decoration: none;
+  color: black;
+}
+.specialty-card-cs:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-10px);
+}
+
+.specialty-card-cs img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.specialty-card-cs h3 {
+  font-size: 30px;
+  font-weight: 800;
+  color: black;
+}
+
+.specialty-section-ck {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Grid chuyên khoa */
+.specialty-grid-ck {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+/* Card chuyên khoa */
+.specialty-card-ck {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+  color: black;
+  min-height: 350px;
+}
+
+.specialty-card-ck:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover overlay (optional, subtle effect) */
+.specialty-card-ck::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(21, 21, 21, 0.05);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.specialty-card-ck:hover::after {
+  opacity: 1;
+}
+
+/* Ảnh chuyên khoa */
+.specialty-card-ck img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  background-color: #f0f0f0;
+}
+
+/* Tiêu đề chuyên khoa */
+.specialty-card-ck h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* Mô tả chuyên khoa */
+.specialty-card-ck .specialty-desc {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* ===== PHÂN TRANG ===== */
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  gap: 6px;
+}
+
+.pagination-controls button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f4f4f4;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.pagination-controls button:hover {
+  background: #e0e0e0;
+}
+
+.pagination-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-controls .active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+.view-more-container {
+  text-align: right; /* Căn phần tử con sang phải */
+  padding-right: 20px; /* Tạo khoảng cách bên phải */
+}
+
+.view-more-btn {
+  display: inline-block;
+  background-color: #8fcce4;
+  color: black;
+  font-size: 18px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease-in-out;
+}
+
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .services-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .specialty-grid {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    height: 30%;
+  }
+}
+.pagination-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+.pagination-controls button {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  background-color: #f0f0f0;
+  color: #333;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.pagination-controls button:hover {
+  background-color: #e0e0e0;
+}
+.pagination-controls button.active {
+  background-color: #125398;
+  color: white;
+  border-color: #007bff;
+}
+
+.pagination-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.servicees-section {
+  padding: 40px 20px;
+  padding-left: 80px;
+  background-color: #fff;
+}
+
+.sectioon-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 10px;
+  color: #222;
+}
+
+.servicees-grid {
+  display: flex;
+  flex-wrap: nowrap; /* Không cho xuống hàng */
+  overflow-x: auto;   /* Cho phép cuộn ngang */
+  scroll-snap-type: x mandatory;
+  justify-content: flex-start;
+  gap: 150px;
+  margin-top: 20px;
+}
+.servicees-grid {
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE/Edge */
+}
+
+.servicees-grid::-webkit-scrollbar {
+  display: none;                /* Chrome/Safari */
+}
+
+.servicee-card {
+  flex: 0 0 auto; /* Không co giãn, giữ kích thước cố định */
+  width: 180px;   /* Tùy chọn: bạn có thể chỉnh kích thước này */
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #000;
+  width: 120px;
+  transition: transform 0.3s;
+  scroll-snap-align: start;
+}
+
+.servicee-card:hover {
+  transform: translateY(-5px);
+}
+
+.servicee-card-icon {
+  width: 200px;
+  height: 180px;
+  border-radius: 50%;
+  background: linear-gradient(to bottom, #fdf5e6, #cceeff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.servicee-card h3 {
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+}
+.service-img {
+  width: 300px;
+  height: 160px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 10px;
+}
+/*cuộn*/
+.scroll-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Nút cuộn trái/phải */
+.scroll-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scroll-button.left {
+  left: -10px;
+}
+
+.scroll-button.right {
+  right: -10px;
+}
+/*gói nổi bậc**/
+.highlight-section {
+  padding: 40px 20px;
+}
+
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.highlight-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.highlight-img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  padding: 16px;
+}
+
+.highlight-content {
+  padding: 16px;
+}
+
+.highlight-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.highlight-org {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.highlight-price {
+  font-size: 14px;
+  color: #333;
+}
+/*sốt xuất huyết*/
+.dengue-banner {
+  display: flex;
+  background: linear-gradient(to right, #e8f6f3, #4ac1db);
+  border-radius: 10px;
+  padding: 30px;
+  margin: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.dengue-icon {
+  flex: 1;
+  text-align: center;
+}
+
+.dengue-icon img {
+  width: 150px;
+  max-width: 100%;
+}
+
+.dengue-content {
+  flex: 2;
+  padding-left: 30px;
+  color: #000;
+}
+
+.dengue-content h2 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.dengue-content p, .dengue-content li {
+  color: #000;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.dengue-content ul {
+  padding-left: 20px;
+}
+.toggle-button {
+  background-color: transparent;
+  border: none;
+  color: #fdf5e6;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.toggle-button:hover {
+  color:#fdf5e6;
+}
+.chatbot-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  cursor: pointer;
+  width: 180px;
+  transition: transform 0.2s ease;
+}
+
+.chatbot-float:hover {
+  transform: scale(1.05);
+}

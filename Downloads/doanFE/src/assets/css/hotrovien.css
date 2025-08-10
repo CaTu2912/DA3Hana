@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+}
+
+/* Flex container to include sidebar + content */
+.container-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+.containerr {
+    background: linear-gradient(to right, #e3f2fd, #ffffff);
+    flex: 1;
+    padding: 5px;
+    overflow-x: auto;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+/* Container bên phải (nội dung) */
+/* Logout Icon */
+.logout-icon {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  z-index: 10;
+}
+
+.logout-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Main Content */
+.contentt {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+  min-width: 800px;
+}
+
+.contentt h1 {
+  font-size: 28px;
+  color: #0d47a1;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Card */
+.cardd {
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Card Header (Tabs) */
+.card-header {
+  display: flex;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.card-header span {
+  flex: 1;
+  padding: 15px;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card-header span:hover {
+  background-color: #7FFF0010;
+}
+
+.card-header .active-tab {
+  background-color: #7FFF0010;
+  color: black;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+thead {
+  background-color: #f8f9fa;
+  color:#000000
+}
+
+th, td {
+  padding: 20px;
+  text-align: left;
+  font-size: 16px;
+  color: #333;
+}
+
+th {
+  text-transform: uppercase;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+td {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+/* Action Buttons */
+.action-button {
+  padding: 8px 12px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.action-button:hover {
+  transform: translateY(-2px);
+}
+
+.action-button.confirm {
+  background-color: transparent;
+  color: #001aff;
+}
+
+.action-button.delete {
+  background-color: transparent;
+  color: #ef0000;
+}
+
+.action-button.edit {
+  background-color: transparent;
+  color: #000000;
+}
+
+.action-button.details {
+  background-color: transparent;
+  color: #000000;
+}
+
+.action-button.complete {
+  background-color: #28a745;
+  color: white;
+}
+
+.action-button.complete:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Modal styles */
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  text-align: center;
+}
+
+.modal-content button {
+  margin: 10px;
+  padding: 10px 20px;
+  background-color: #6f42c1;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background-color: #5a34b3;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  gap: 6px;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.pagination button.active {
+  background: #007bff;
+  color: white;
+}
+
+.pagination button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+/* Modal chi tiết lịch hẹn */
+.detail-modal {
+  max-height: 100vh;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.close-button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.2s ease;
+}
+
+.close-button:hover {
+  background-color: #0056b3;
+}

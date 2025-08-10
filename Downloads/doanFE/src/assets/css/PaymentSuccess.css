@@ -1,0 +1,27 @@
+/* src/pages/PaymentSuccess.css */
+.payment-success-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* Chiều cao đầy đủ màn hình */
+  background-color: #e0f7fa; /* Màu nền xanh sáng */
+}
+
+.payment-success-box {
+  text-align: center;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.payment-success-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #388e3c; /* Màu xanh lá */
+  margin-bottom: 1rem;
+}
+
+.payment-success-message {
+  color: #616161; /* Màu xám nhạt */
+}

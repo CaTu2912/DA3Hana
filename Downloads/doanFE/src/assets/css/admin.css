@@ -1,0 +1,245 @@
+/* admin.css */
+
+/* General container for the dashboard */
+.p-10 {
+  padding: 2.5rem; /* Matches p-10 */
+}
+
+.bg-gray-50 {
+  background-color: #f9fafb; /* Matches Tailwind's gray-50 */
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.font-sans {
+  font-family: sans-serif;
+}
+
+/* Heading for the dashboard */
+.text-3xl {
+  font-size: 1.875rem; /* Matches text-3xl */
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem; /* Matches mb-6 */
+}
+
+.text-blue-700 {
+  color: #1d4ed8; /* Matches Tailwind's blue-700 */
+}
+
+/* Grid layout for the cards (horizontal alignment) */
+.grid {
+  display: grid;
+}
+
+.grid-cols-1 {
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) { /* Matches md: breakpoint in Tailwind */
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns for horizontal alignment */
+  }
+}
+
+.gap-6 {
+  gap: 1.5rem; /* Matches gap-6 */
+ ;
+}
+
+.mb-8 {
+  margin-bottom: 2rem; /* Matches mb-8 */
+}
+
+/* Card styling for each section (Tổng lịch hẹn, Bệnh nhân mới, Bác sĩ hot nhất) */
+.bg-white {
+  background-color: #ffffff;
+  text-align: center;
+  }
+
+.p-6 {
+  padding: 1.5rem; /* Matches p-6 */
+}
+
+.rounded-xl {
+  border-radius: 0.75rem; /* Matches rounded-xl */
+}
+
+.border {
+  border-width: 1px;
+}
+
+.border-gray-200 {
+  border-color: #e5e7eb; /* Matches Tailwind's gray-200 */
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); /* Matches Tailwind's shadow-sm */
+}
+
+/* Typography inside the cards */
+.text-sm {
+font-size: 0.875rem; /* Matches text-sm */
+}
+
+.text-gray-500 {
+  color: #6b7280; /* Matches Tailwind's gray-500 */
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.mb-1 {
+  margin-bottom: 0.25rem; /* Matches mb-1 */
+}
+
+.text-2xl {
+  font-size: 1.5rem; /* Matches text-2xl */
+}
+
+.text-gray-800 {
+  color: #1f2937; /* Matches Tailwind's gray-800 */
+}
+
+.mt-2 {
+  margin-top: 0.5rem; /* Matches mt-2 */
+}
+
+/* Flex layout for value and percentage */
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1 {
+  gap: 0.25rem; /* Matches gap-1 */
+}
+
+/* Percentage tags */
+.text-blue-600 {
+  color: #2563eb; /* Matches Tailwind's blue-600 */
+}
+
+.bg-blue-100 {
+  background-color: #dbeafe; /* Matches Tailwind's blue-100 */
+}
+
+.text-green-600 {
+  color: #16a34a; /* Matches Tailwind's green-600 */
+}
+
+.bg-green-100 {
+  background-color: #dcfce7; /* Matches Tailwind's green-100 */
+}
+
+.text-orange-600 {
+  color: #ea580c; /* Matches Tailwind's orange-600 */
+}
+
+.bg-orange-100 {
+  background-color: #ffedd5; /* Matches Tailwind's orange-100 */
+}
+
+.text-sm {
+  font-size: 0.875rem; /* Already defined, reused for percentage tags */
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem; /* Matches px-2 */
+}
+
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem; /* Matches py-1 */
+}
+
+.rounded {
+  border-radius: 0.25rem; /* Matches Tailwind's rounded */
+}
+
+/* SVG icons inside percentage tags */
+.h-4 {
+  height: 1rem; /* Matches h-4 */
+}
+
+.w-4 {
+  width: 1rem; /* Matches w-4 */
+}
+
+.rotate-180 {
+  transform: rotate(180deg); /* Matches rotate-180 */
+}
+
+/* Highlighted text in the description (e.g., "35,000 lịch hẹn") */
+.text-blue-600.font-medium {
+  color: #2563eb; /* Matches text-blue-600 */
+  font-weight: 500; /* Matches font-medium */
+}
+
+.text-green-600.font-medium {
+  color: #16a34a; /* Matches text-green-600 */
+  font-weight: 500;
+}
+
+.text-orange-600.font-medium {
+  color: #ea580c; /* Matches text-orange-600 */
+  font-weight: 500;
+}
+
+/* Chart container styling */
+@media (min-width: 1024px) { /* Matches lg: breakpoint in Tailwind */
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.gap-8 {
+  gap: 2rem; /* Matches gap-8 */
+}
+
+.rounded-2xl {
+  border-radius: 1rem; /* Matches rounded-2xl */
+}
+
+.shadow-md {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); /* Matches Tailwind's shadow-md */
+}
+
+.text-lg {
+  font-size: 1.125rem; /* Matches text-lg */
+}
+
+.mb-4 {
+  margin-bottom: 1rem; /* Matches mb-4 */
+}
+
+.chart-wrapper {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.chart-box {
+  flex: 1;
+  min-width: 300px;
+}

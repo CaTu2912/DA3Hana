@@ -1,0 +1,109 @@
+import React, { useState } from 'react';
+import Navbar from "../Navbar";
+import Footer from "../Footer";
+import "../assets/css/sxh.css";
+import { useNavigate } from 'react-router-dom';
+import LgModal from '../components/lgModal';
+import gxh from '../assets/img/Goixetnghiem/goidiung.jpg';
+
+const C1 = () => {
+  const [showModal, setShowModal] = useState(false);
+    const navigate = useNavigate(); 
+  const [pendingLink, setPendingLink] = useState(null);
+  const [selectedTime, setSelectedTime] = useState(null);
+
+  const availableSlots = [
+    "7:00 - 18:30",
+    "9:00 - 11:00",
+    "13:00 - 15:00"
+  ];
+
+const handleSlotClick = (time) => {
+  const token = localStorage.getItem('token');
+  const name = encodeURIComponent("GÓI SOI DA DO VIÊM DA CẤP TÍNH");
+  const price = 900000;
+
+  const link = `/maulichhen?time=${encodeURIComponent(time)}&name=${name}&price=${price}`;
+
+  if (!token) {
+    setPendingLink(link);
+    setSelectedTime(time);
+    setShowModal(true);
+  } else {
+    navigate(link);
+  }
+};
+
+  const handleLogin = () => {
+    setShowModal(false);
+    if (pendingLink) {
+      window.location.href = pendingLink;
+    } else {
+      window.location.href = '/Dangnhap';
+    }
+  };
+
+  const handleCloseModal = () => {
+    setShowModal(false);
+    setPendingLink(null);
+  };
+
+  return (
+    <>
+      <Navbar />
+      <div className="sxhh-container">
+        <div className="sxhh-header">
+          <img src={gxh} alt="Gói sốt xuất huyết" className="sxhh-img" />
+          <div className="sxhh-info">
+            <h1>Gói xét nghiệm, soi da do viêm cấp nặng</h1>
+            <p>Hệ thống máy xét nghiệm tự động, hiện đại, hầu hết được nhập khẩu từ Mỹ, Châu Âu</p>
+         
+          </div>
+        </div>
+
+        <div className="sxh-schedule">
+          <h3>📅 LỊCH XÉT NGHIỆM</h3>
+          <div className="sxh-slots">
+            {availableSlots.map((time, idx) => (
+              <button key={idx} className="sxh-slot" onClick={() => handleSlotClick(time)}>{time}</button>
+            ))}
+          </div>
+          <p className="sxh-warning">🔥 Sau 15h không nhận lấy mẫu tại nhà và dịch vụ chẩn đoán hình ảnh (siêu âm, X-Quang), quý khách vui lòng chọn khung giờ sớm hơn</p>
+        </div>
+        <div className="sxh-price">
+        <h3>💰 GIÁ XÉT NGHIỆM</h3>
+        <p><strong>900.000đ</strong> <span className="sxh-price-detail"> (Đã bao gồm phí lấy mẫu và xử lý kết quả)</span></p>
+        </div>
+
+
+        <div className="sxh-details">
+          <h3>Gói xét nghiệm thực hiện bởi Trung tâm xét nghiệm IMS</h3>
+          <ul>
+            <li>Phòng xét nghiệm tân tiến với nhiều thiết bị, máy móc hiện đại</li>
+            <li>Dàn hệ thống máy xét nghiệm tự động đảm bảo kết quả nhanh chóng và chính xác</li>
+            <li>Sử dụng kỹ thuật lấy mẫu chân không - giảm cảm giác đau, giảm nguy cơ vỡ ven và vỡ hồng cầu</li>
+            <li>Danh mục xét nghiệm đa dạng phục vụ theo từng nhu cầu thăm khám, kiểm tra sức khỏe</li>
+            <li>Mạng lưới cơ sở lấy mẫu xét nghiệm rộng lớn trên các quận và một số tỉnh thành miền nam Việt Nam - thuận tiện cho việc di chuyển</li>
+            <li>Các kết quả trong phòng thí nghiệm được quản lý thông qua hệ thống nội kiểm (IQC) và ngoại kiểm (EQC)</li>
+          </ul>
+
+          <table className="sxh-table">
+            <thead>
+              <tr><th colSpan="2">Danh mục Xét nghiệm</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td><strong>Xét nghiệm máu</strong></td></tr>
+              <tr><td>1</td><td><strong>Soi da</strong></td></tr>
+              <tr><td>2</td><td><strong>Nước tiểu</strong></td></tr>
+              <tr><td>3</td><td>Lấy biểu bì da<br/><small>Phát hiện ra những bất thường đông máu</small></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      {showModal && <LgModal onLogin={handleLogin} onClose={handleCloseModal} />}
+      <Footer />
+    </>
+  );
+};
+
+export default C1;  

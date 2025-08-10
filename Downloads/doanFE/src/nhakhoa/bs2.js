@@ -1,0 +1,115 @@
+
+
+
+
+import React, { useState } from 'react';
+import Navbar from "../Navbar";
+import Footer from "../Footer";
+import "../assets/css/sxh.css";
+import { useNavigate } from 'react-router-dom';
+import LgModal from '../components/lgModal';
+import gxh from '../assets/img/bacsi/bsthanh.png';
+
+const Sxh1 = () => {
+  const [showModal, setShowModal] = useState(false);
+    const navigate = useNavigate(); 
+  const [pendingLink, setPendingLink] = useState(null);
+  const [selectedTime, setSelectedTime] = useState(null);
+
+  const availableSlots = [
+    "8:00 - 9:30",
+    "9:30 - 11:00",
+    "13:30 - 15:00",
+    "15:00 - 16:300"
+  ];
+
+const handleSlotClick = (time) => {
+  const token = localStorage.getItem('token');
+  const name = encodeURIComponent("Bác sĩ Đỗ Hải Đăng");
+  const price = 350000;
+
+  const link = `/maulichhen?time=${encodeURIComponent(time)}&name=${name}&price=${price}`;
+
+  if (!token) {
+    setPendingLink(link);
+    setSelectedTime(time);
+    setShowModal(true);
+  } else {
+    navigate(link);
+  }
+};
+
+  const handleLogin = () => {
+    setShowModal(false);
+    if (pendingLink) {
+      window.location.href = pendingLink;
+    } else {
+      window.location.href = '/Dangnhap';
+    }
+  };
+
+  const handleCloseModal = () => {
+    setShowModal(false);
+    setPendingLink(null);
+  };
+
+  return (
+    <>
+      <Navbar />
+      <div className="sxhh-container">
+        <div className="sxhh-header">
+  <div className="doctorr-avatar">
+    <img src={gxh} alt="Trám răng " />
+  </div>
+  <div className="doctor-info">
+    <h1>Bác sĩ Đỗ Hải Đăng</h1>
+    <p>Hơn 15 năm kinh nghiệm trong lĩnh vực Nha khoa Bác sĩ nhận khám cho khách hàng từ 2 tuổi trở lên</p>
+  </div>
+</div>
+
+
+        <div className="sxh-schedule">
+          <h3>📅 LỊCH KHÁM</h3>
+          <div className="sxh-slots">
+            {availableSlots.map((time, idx) => (
+              <button key={idx} className="sxh-slot" onClick={() => handleSlotClick(time)}>{time}</button>
+            ))}
+          </div>
+        
+        </div>
+        <div className="sxh-price">
+        <h3>💰 GIÁ KHÁM</h3>
+        <p><strong> 350.000đ</strong> <span className="sxh-price-detail"></span></p>
+        </div>
+
+
+        <div className="sxh-details">
+          <h3>Khám và điều trị</h3>
+          <ul>
+            <li>Trám răng thấm mỹ</li>
+            <li>Trám răng sứ</li>
+            <li>Trám răng thường</li>
+          </ul>
+
+          <h3>Quá trình công tác</h3>
+          <ul>
+            <li> Trưởng phòng khám tại Nha khoa quốc tế Dencos Luxury (2016 - 2019)</li>
+            <li> Trưởng phòng khám tại Nha khoa Kim (2015 - 2016)</li>
+            <li> Trưởng phòng khám tại Nha khoa Quốc Tế Việt Pháp (2014 - 2015) </li>
+            <li> Bác sĩ tại Nha khoa Úc Châu (2006 - 2014)</li> 
+          </ul>
+
+           <h3>Quá trình đào tạo</h3>
+          <ul>
+            <li>Tham gia nhiều khóa học chuyên sâu và hội thảo chuyên đề cấy ghép implant và phục hình thẩm mỹ tại Singapore, Mỹ…</li>
+            <li>Tốt nghiệp Bác sĩ chuyên khoa Răng Hàm Mặt, Đại học Y Thái Bình</li>
+          </ul>
+        </div>
+      </div>
+      {showModal && <LgModal onLogin={handleLogin} onClose={handleCloseModal} />}
+      <Footer />
+    </>
+  );
+};
+
+export default Sxh1;  

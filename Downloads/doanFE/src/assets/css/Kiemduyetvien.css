@@ -1,0 +1,118 @@
+/* Kiểm duyệt viên - CSS */
+.approval-container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .doctorr-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .doctorr-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  .doctorr-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    /* object-fit: cover; */
+    border: 3px solid #007bff;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    color: #222;
+  }
+  
+  p {
+    font-size: 1rem;
+    color: #555;
+    margin: 5px 0;
+  }
+  
+  .status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+  
+  .status.pending {
+    color: #ff9800;
+  }
+  
+  .status.approved {
+    color: #4caf50;
+  }
+  
+  .status.rejected {
+    color: #f44336;
+  }
+  
+  .action-buttonss {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  .btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .btn-approvee {
+    background: #28a745;
+    color: white;
+  }
+  
+  .btn-rejectt {
+    background: #dc3545;
+    color: white;
+  }
+  
+  .btn-infoo {
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+  }
+  
+  .btn:hover {
+    transform: scale(1.05);
+  }
+  
+  .btn-approvee:hover {
+    background: #218838;
+  }
+  
+  .btn-rejectt:hover {
+    background: #c82333;
+  }
+  
+  .btn-infoo:hover {
+    background: #0056b3;
+    text-decoration: none;
+  }

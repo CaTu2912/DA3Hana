@@ -1,0 +1,62 @@
+.dklichlam-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+.dklichlam-container h2 {
+  text-align: center;
+  color: #4a148c;
+  margin-bottom: 25px;
+}
+
+.dklichlam-container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.dklichlam-container select,
+.dklichlam-container input,
+.dklichlam-container button {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.dklichlam-container select:focus,
+.dklichlam-container input:focus {
+  border-color: #4a148c;
+  outline: none;
+  box-shadow: 0 0 4px rgba(74, 20, 140, 0.3);
+}
+
+.dklichlam-container .date-picker-wrapper {
+  margin-bottom: 15px;
+}
+
+.dklichlam-container button {
+  background-color: #4a148c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.dklichlam-container button:hover {
+  background-color: #6a1b9a;
+}
+
+.dklichlam-container button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

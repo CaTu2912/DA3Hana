@@ -1,0 +1,106 @@
+/* Banner icon + content */
+.dengue-banner {
+  display: flex;
+  align-items: center;
+  padding: 30px;
+  background: linear-gradient(to right, #e0f7fa, #80deea);
+  border-radius: 10px;
+  margin: 20px auto;
+  max-width: 1200px;
+  gap: 30px;
+}
+
+.dengue-icon img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+}
+
+.dengue-content h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #01579b;
+}
+
+.dengue-content p,
+.dengue-content li {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.dengue-content ul {
+  margin-left: 20px;
+  list-style: disc;
+}
+
+/* Time slot list */
+.time-slot-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 0 20px;
+}
+
+.time-slot {
+  padding: 10px 18px;
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.time-slot:hover {
+  background-color: #b3e5fc;
+  border-color: #0288d1;
+}
+
+/* Xóa gạch chân ở liên kết (trong bảng, chi tiết, mô tả...) */
+a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+/* Table danh mục xét nghiệm */
+.test-table {
+  max-width: 1100px;
+  margin: 40px auto;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.test-table th {
+  background-color: #4dd0e1;
+  color: white;
+  font-weight: bold;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.test-table td {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+}
+
+.test-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.test-table tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+/* Mô tả phần dưới */
+.section-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 30px 0 15px;
+  text-align: center;
+  color: #0277bd;
+}

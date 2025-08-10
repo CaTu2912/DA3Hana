@@ -1,0 +1,323 @@
+/* ===== Chung cho container ===== */
+.doctor-list-container {
+  max-width: 98%;
+  margin: 20px auto;
+}
+
+/* Tiêu đề */
+h2 {
+  font-size: 30px;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+/* ===== Danh sách bác sĩ 2 cột ===== */
+.doctor-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* ===== Thẻ bác sĩ (card) ===== */
+.doctor-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+  position: relative;
+  background: #fff;
+}
+
+.doctor-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Ảnh bác sĩ dạng tròn nhỏ ===== */
+.doctor-image,
+.avatar-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ccc;
+  margin-right: 15px;
+  transition: transform 0.3s;
+}
+
+/* ===== Thông tin bác sĩ ===== */
+.doctor-detailss h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.doctor-detailss p {
+  font-size: 13px;
+  color: #666;
+  margin: 2px 0;
+}
+
+/* ===== Hover hiện nút hành động ===== */
+.doctor-actions {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  gap: 10px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.doctor-card:hover .doctor-actions {
+  opacity: 1;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 4px 8px;
+  font-size: 14px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background-color: #3498db;
+  color: white;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* ===== Time slot chọn giờ ngang qua ===== */
+.time-slot-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.time-slot-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #f0f0f0;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* ===== Thông tin chi tiết bác sĩ khi preview ===== */
+.doctor-container {
+  max-width: 100%;
+  padding-left: 20px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.doctor-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.doctor-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #1f3d5d;
+  transition: transform 0.3s ease-in-out;
+}
+
+.doctor-avatar:hover {
+  transform: rotate(5deg);
+}
+
+.doctor-infoo p {
+  padding-left: 15px;
+  color: #333;
+  padding-top: 2px;
+  font-size: 16px;
+}
+
+/* ===== Lịch làm việc của bác sĩ ===== */
+.schedule-section {
+  margin-top: 20px;
+}
+
+.schedule-section h3 {
+  color: #45c3d2;
+  border-bottom: 2px solid #45c3d2;
+  padding-bottom: 5px;
+  font-size: 20px;
+}
+
+.schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.schedule-slot {
+  display: block;
+  background: #e9ecef;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-slot:hover {
+  background: #45c3d2;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* ===== Thông tin phòng khám ===== */
+.clinic-info {
+  margin-top: 20px;
+}
+
+.clinic-info h3 {
+  margin-bottom: 10px;
+  color: #45c3d2;
+  font-size: 20px;
+  text-align: left;
+}
+
+.clinic-info p {
+  margin: 5px 0;
+  color: #333;
+}
+
+.clinic-info a {
+  color: #45c3d2;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.clinic-info a:hover {
+  text-decoration: underline;
+  color: #45c3d2;
+}
+
+/* ===== Form chỉnh sửa layout ===== */
+.edit-doctor-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.edit-doctor-form {
+  width: 100%;
+  max-width: 1100px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-columns {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.form-column {
+  flex: 1;
+  min-width: 320px;
+}
+
+.update-btn {
+  background: #1f3d5d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.update-btn:hover {
+  background: #45c3d2;
+}
+.image-preview-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.image-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar-preview {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+}
+
+.avatar-preview.placeholder {
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #999;
+  font-size: 12px;
+}
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.page-btn {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  background-color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.page-btn.active {
+  background-color: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.page-btn:hover {
+  background-color: #ecf0f1;
+}
+.doctor-info-row {
+  display: flex;
+  justify-content: space-between; /* hoặc dùng gap nếu muốn khoảng cách */
+  gap: 20px; /* hoặc bao nhiêu tùy thích */
+}

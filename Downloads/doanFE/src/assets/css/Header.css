@@ -1,0 +1,93 @@
+.header-container {
+  background-image: url("../img/Logo.jpg"); /* Ảnh nền */
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-top: 40px; /* Tạo khoảng cách từ trên xuống */
+  padding-bottom: 10px; /* Giữ khoảng cách bên dưới */
+  color: rgb(246, 246, 246); /* Màu chữ */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.overlayy {
+  background-color: rgba(250, 244, 244, 0.474); /* lớp mờ trắng */
+  padding: 20px 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+.overlayy h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  margin: 0;
+}
+.header-containeer {
+  background-image: url("../img/xetnghiemm.jpg"); /* Ảnh nền */
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding-top: 120px; /* Tạo khoảng cách từ trên xuống */
+  padding-bottom: 200px; /* Giữ khoảng cách bên dưới */
+  color: white; /* Màu chữ */
+}
+ .header-containeer h1 {
+    font-size: 60px;
+    font-weight: bold;
+    font-family: Montserrat, sans-serif !important;
+    color: #2b4a61;
+    margin-bottom: 10px;
+  }
+
+  .header-container h1 {
+    font-size: 45px;
+    font-weight: bold;
+    font-family: Montserrat, sans-serif !important;
+    color: #2b4a61;
+    margin-bottom: 10px;
+  }
+  
+  .search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 250px;
+  }
+  
+  .search-box input {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #53636c;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .search-btn {
+    background-color: #c2dfea;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .search-btn:hover {
+    background-color: #dce6ec;
+  }
+  
+  .hospital-selection {
+    font-size: 18px;
+    color: #004d40;
+    cursor: pointer;
+  }
+  
+  .hospital-selection:hover {
+    text-decoration: underline;
+  }
+  input{
+font-size: 10px;
+  }

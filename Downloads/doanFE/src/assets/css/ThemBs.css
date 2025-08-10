@@ -1,0 +1,396 @@
+/* Layout wrapper chia Sidebar và Form */
+.edit-doctor-wrapper1 {
+  display: flex;
+  min-height: 50vh;
+  background-color: #f5f5f5;
+}
+
+/* Sidebar giữ nguyên */
+.sidebar {
+  width: 250px;
+  background-color: #1f3d5d;
+  color: white;
+  padding: 20px;
+}
+
+/* Form chiếm phần còn lại */
+.edit-doctor-form1 {
+  max-width: 100%;
+  flex: 1;
+  background: white;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+.edit-doctor-form2 {
+  max-width: 100%;
+  flex: 1;
+  background: white;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+/* Tiêu đề form */
+.form-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1f3d5d;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Bố cục 2 cột */
+.form-columns1 {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.form-column1 {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* Label và input form */
+.edit-doctor-form1 label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.edit-doctor-form1 input,
+.edit-doctor-form1 textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s;
+}
+
+.edit-doctor-form1 input:focus,
+.edit-doctor-form1 textarea:focus {
+  border-color: #45c3d2;
+  outline: none;
+}
+
+/* Khung giờ khám */
+.time-slot-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-bottom: 5px;
+}
+
+.time-slot-item {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  background: #e0f7fa;
+  padding: 3px 3px;
+  border-radius: 3px;
+  border: 1px solid #45c3d2;
+}
+
+/* Ảnh bác sĩ */
+.image-preview-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.image-block img.avatar-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #45c3d2;
+}
+
+/* Nút thêm mô tả */
+.add-mota-btn {
+  background-color: #45c3d2;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background 0.3s;
+}
+
+.add-mota-btn:hover {
+  background-color: #1f3d5d;
+}
+
+/* Nút cập nhật */
+.update-btn1 {
+  text-align: center;
+  margin-top: 40px;
+  background-color: none;
+  color: black;
+  padding: 30px 25px;
+  border: none;
+  max-width: 150px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.update-btn1:hover {
+  background-color: #0866ff;
+}
+.form-columns1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.form-column1 {
+  flex: 1;
+  min-width: 300px;
+}
+
+.form-column1.full-width {
+  width: 100%;
+}
+
+.form-buttons1 {
+  text-align: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.next-btn1,
+.back-btn,
+.update-btn1 {
+  background-color: #0866ff;
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.update-btn1:hover{
+  color: #fff;
+  background-color: #0756d5;
+}
+
+.next-btn1:hover,
+.back-btn:hover
+ {
+  color: #0866ff;
+  background-color: #FFFF;
+}
+button {
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+/* Tăng khoảng cách giữa chuyên khoa và ảnh */
+.edit-doctor-form1 select[name="specialty"] {
+  margin-bottom: 10px;
+}
+
+.edit-doctor-form1 input[type="file"] {
+  margin-top: 0px;
+}
+.edit-doctor-form1 select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  appearance: none; /* Ẩn giao diện mặc định của trình duyệt */
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%204%205'%3E%3Cpath%20fill='%2345c3d2'%20d='M2%200L0%202h4L2%200z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.edit-doctor-form1 select:focus {
+  border-color: #45c3d2;
+  outline: none;
+}
+/* Modal overlay nằm giữa màn hình */
+/* .modal-overlay-center {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.modal-overlay-center {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  background-color: rgba(0, 0, 0, 0.4);
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(0,0,0,0.15);
+}
+
+.modal-close-btn {
+  background-color: none;
+  color: black;
+  padding: 8px 16px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+} */
+.wide-textarea {
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+  padding: 8px;
+  font-size: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+/* SuaLichHen.css */
+
+.container-sua-lichhen {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container-sua-lichhen h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #2c3e50;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+.form-section label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.form-section input,
+.form-section textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.form-section input:focus,
+textarea:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.button-submit {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.button-submit button {
+  background-color: #27ae60;
+  color: white;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-submit button:hover {
+  background-color: #219150;
+}
+.modal-overlay-center {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  position: relative; /* quan trọng để định vị nút ❌ */
+  background: white;
+  padding: 40px 35px;
+  border-radius: 8px;
+  min-width: 320px;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 1px;   /* cách trên */
+  right: 0px; /* cách phải */
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: #e74c3c;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.modal-close-btn:hover {
+  transform: scale(1.2);
+}
+

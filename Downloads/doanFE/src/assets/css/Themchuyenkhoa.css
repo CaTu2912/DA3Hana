@@ -1,0 +1,59 @@
+.add-specialty-wrapper {
+  align-items: flex-start; 
+  display: flex;
+  gap: 5px;
+  padding: 5px;
+}
+
+.add-specialty-form {
+  margin-left: 350px;
+  margin-top: 100px;
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.add-specialty-form input[type="text"],
+.add-specialty-form input[type="file"] {
+  display: block;
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.add-specialty-form button {
+  background-color: #0866ff;
+  padding: 10px 20px;
+  color: #fff;
+  border: 3;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.notification {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+  animation: fadeOut 2s ease-in-out forwards;
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+input[type="file"] {
+  border: 2px solid #ccc;
+  padding: 6px;
+  border-radius: 8px;
+}
+.center-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}

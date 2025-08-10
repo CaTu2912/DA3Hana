@@ -1,0 +1,117 @@
+/* Định dạng container tổng */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;    
+  }
+
+  .login-container img{
+    height: 500px;
+    max-width: 600px;
+    border-top-left-radius: 5%;
+    border-bottom-left-radius: 5%;
+  }
+  
+  /* Cột hình ảnh bên trái */
+  .image-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e6e6e6;
+    overflow: hidden;
+  }
+  
+  /* Cột form đăng nhập bên phải */
+  .loginn-box {
+    flex: 1;
+    background-color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 423px;
+    max-width: 400px;
+    box-shadow: 0px 0px 20px rgba(0.1, 0.1, 0.1, 0.1);
+    border-bottom-right-radius: 15px;
+    border-top-right-radius: 20px;
+  }
+  
+  /* Tiêu đề */
+  .loginn-box h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 40px;
+    color:#45c3d2;
+    font-weight: bold;
+    font-family: Montserrat, sans-serif !important;
+  }
+  
+  /* Input group */
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .input-group label {
+    display: block;;
+    color:rgb(16, 85, 87);
+    margin-bottom: 5px;
+    font-family: Montserrat, sans-serif !important;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  /* Nút đăng nhập */
+  .login-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #346dbc;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    font-family: Montserrat, sans-serif !important;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .login-container {
+      flex-direction: column;
+    }
+  
+    .image-container {
+      display: none;
+    }
+  
+    .login-box {
+      width: 100%;
+      border-radius: 10px;
+      max-width: 100%;
+    }
+  }
+  .text-red-500 {
+    color: #ef4444;
+  }
+  .text-sm {
+    font-size: 0.875rem;
+  }
+  .input-group {
+    margin-bottom: 1rem;
+  }
+  .input-group p {
+    margin-top: 0.25rem;
+  }
+  .login-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }

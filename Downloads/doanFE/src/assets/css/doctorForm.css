@@ -1,0 +1,156 @@
+/* Căn giữa form và tạo hiệu ứng bóng */
+.doctor-form {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.doctor-form:hover {
+  transform: scale(1.02);
+}
+
+/* Tiêu đề */
+.doctor-form h2 {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 22px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Ảnh đại diện */
+.image-upload {
+  text-align: center;
+}
+
+.image-upload img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #3498db;
+  transition: transform 0.3s ease;
+}
+
+.image-upload img:hover {
+  transform: scale(1.1);
+}
+.image-upload input {
+  display: block;
+  margin: 10px auto;
+}
+
+.image-upload img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.image-upload img:hover {
+  transform: scale(1.1);
+}
+
+.remove-image-btn {
+  top: -5px;
+  right: -5px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.remove-image-btn:hover {
+  background: darkred;
+}
+
+/* Inputs */
+.doctor-form label {
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 5px;
+}
+
+.doctor-form input,
+.doctor-form textarea {
+  width: 90%;
+  padding: 12px;
+  border: 2px solid #bdc3c7;
+  border-radius: 8px;
+  transition: border 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  font-size: 14px;
+}
+
+.doctor-form input:focus,
+.doctor-form textarea:focus {
+  border-color: #3498db;
+  outline: none;
+  box-shadow: 0 0 8px rgba(52, 152, 219, 0.6);
+}
+
+/* Nút lưu thông tin */
+.submit-bbtn {
+  background: linear-gradient(135deg, #007bff, #00d4ff); /* Màu xanh gradient */
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 200px;
+  margin: 20px auto;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.submit-bbtn:hover {
+  background: linear-gradient(135deg, #0056b3, #0097d7);
+  transform: scale(1.05);
+  box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.submit-bbtn:active {
+  transform: scale(0.98);
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.css-13cymwt-control {
+  border-radius: 8px !important;
+  border: 1px solid #3068a4 !important;
+  box-shadow: 0px 2px 6px rgba(0, 123, 255, 0.2);
+}
+
+.css-1pahdxg-control {
+  border-color: #00a7b3 !important;
+  box-shadow: 0px 0px 6px rgba(0, 86, 179, 0.4) !important;
+}
+.experience-dropdown{
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #304e6f;
+  font-size: 16px;
+}
+.experience-dropdown:focus{
+  border-color: #657d97;
+  box-shadow: 0px 0px 6px rgba(0, 86, 179, 0.4);
+}

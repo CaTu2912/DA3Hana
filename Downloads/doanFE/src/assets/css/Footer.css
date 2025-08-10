@@ -1,0 +1,127 @@
+/* Định dạng tổng thể cho footer */
+.footer {
+    font-family: Montserrat, sans-serif !important;
+    padding: 20px;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    background-color: rgb(100 185 229 / var(--tw-bg-opacity, 1));
+}
+.logoo{
+margin-left: 250px;
+}
+
+.logo-image {
+  margin-right: 20px;
+  height: 80px;         /* thu nhỏ chiều cao */
+  border-radius: 45px;   /* bo góc nhẹ, bạn có thể tăng giá trị */
+  object-fit: cover;    /* giữ tỷ lệ và cắt phần dư */
+}
+.logoo-image {
+  margin-right: 20px;
+  height: 80px;         /* thu nhỏ chiều cao */
+  border-radius: 45px;   /* bo góc nhẹ, bạn có thể tăng giá trị */
+  object-fit: cover;    /* giữ tỷ lệ và cắt phần dư */
+}
+.footer .logoo{
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+    margin: center;
+    margin-right: 20px;
+}
+
+/* Wrapper để căn giữa danh sách footer-links */
+.footer-center {
+    flex: 1; /* Đảm bảo phần giữa có thể mở rộng */
+    display: flex;
+    justify-content: center;
+  }
+
+/* Định dạng danh sách liên kết */
+.footer-links {
+    display: flex;
+    gap: 30px; /* Khoảng cách giữa các mục */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Định dạng từng mục */
+.footer-links li {
+    display: flex;
+    align-items: center;
+  } 
+/* Style cho các liên kết trong footer */
+.footer-links li a {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: flex;
+    gap: 15px;
+}
+
+.footer-links a:hover {
+    color: #486183;
+}
+/* Biểu tượng mạng xã hội */
+.social-media-links {
+    margin-top: 20px;
+}
+
+/* Căn chỉnh icon và tạo hiệu ứng */
+.social-media-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 20px;
+    margin: 0 10px;
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+    color: white; /* Mặc định icon màu trắng */
+}
+
+/* Facebook */
+.facebook {
+    background-color: #1877f2;
+}
+.facebook:hover {
+    background-color: #0d6efd;
+    transform: scale(1.2);
+}
+
+/* Instagram (Gradient màu thương hiệu) */
+.instagram {
+    background: linear-gradient(135deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+}
+.instagram:hover {
+    transform: scale(1.2);
+}
+
+/* Zalo (Dùng màu của Facebook Messenger) */
+.zalo {
+    background-color:white;
+}
+.zalo:hover {
+    background-color: white;
+    transform: scale(1.2);
+}
+
+/* Hiệu ứng hover chung cho icon */
+.social-media-links a:hover {
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.footer-content h1{
+    text-align: center;
+}
+.social-media-links{
+    text-align: center;
+}

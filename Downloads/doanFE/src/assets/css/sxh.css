@@ -1,0 +1,187 @@
+/* Tổng layout */
+.sxhh-container {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background-color: #fff;
+}
+
+/* Phần đầu: ảnh và mô tả gói */
+.sxhh-header {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.sxhh-img {
+  width: 240px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.sxhh-info h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #01579b;
+}
+
+.sxhh-info p {
+  font-size: 15px;
+  margin: 4px 0;
+}
+
+/* Phần lịch xét nghiệm */
+.sxh-schedule {
+  margin-bottom: 40px;
+}
+
+.sxh-schedule h3 {
+  font-size: 18px;
+  color: #0277bd;
+  margin-bottom: 10px;
+}
+
+.sxh-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.sxh-slot {
+  padding: 10px 20px;
+  background-color: #f1f1f1;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-size: 15px;
+}
+
+.sxh-slot:hover {
+  background-color: #b2ebf2;
+  border-color: #0288d1;
+}
+
+.sxh-warning {
+  font-size: 14px;
+  color: #d32f2f;
+  margin-top: 10px;
+}
+
+/* Phần chi tiết gói xét nghiệm */
+.sxh-details h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+  font-weight: bold;
+  color: #01579b;
+}
+
+.sxh-details ul {
+  list-style: disc;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.sxh-details ul li {
+  margin-bottom: 6px;
+}
+
+/* Bảng xét nghiệm */
+.sxh-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.sxh-table thead th {
+  background-color: #4dd0e1;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  border: 1px solid #ccc;
+}
+
+.sxh-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  vertical-align: top;
+}
+
+.sxh-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.sxh-table tr:nth-child(odd) {
+  background-color: #fff;
+}
+
+.sxh-table small {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Bỏ gạch chân cho toàn bộ liên kết */
+a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sxhh-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sxhh-img {
+    width: 100%;
+    height: auto;
+  }
+
+  .sxh-slots {
+    flex-direction: column;
+  }
+
+  .sxh-slot {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.sxhh-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.doctorr-avatar img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #2c3e50; /* viền mảnh màu xanh đậm */
+}
+
+.doctorr-info h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.doctorr-info p {
+  margin-top: 5px;
+  font-size: 1rem;
+  color: #555;
+}
